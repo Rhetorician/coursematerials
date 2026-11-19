@@ -45,6 +45,8 @@
       html = html.split(pair[0]).join(pair[1]);
     });
 
+    html = html.replace(/<dt>Section<\/dt>\s*<dd>[^<]*<\/dd>\s*<dt>Class number<\/dt>\s*<dd>[^<]*<\/dd>/, "");
+
     document.open();
     document.write(html);
     document.close();

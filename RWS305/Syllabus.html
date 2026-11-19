@@ -19,6 +19,8 @@
 
     html = html.split('<dt>Office location</dt>\n<dd>Zoom</dd>\n</dl>\n<dl class="info-card">\n<dt>Office hours</dt>\n<dd>Thursdays, 4:00 PM to 6:40 PM, and by appointment</dd>').join('<dt>Office location</dt>\n<dd>SH-106D</dd>\n</dl>\n<dl class="info-card">\n<dt>Office hours</dt>\n<dd>Thursdays, 4:00 PM to 6:40 PM, and by appointment<br><a href="https://sdsu.zoom.us/j/85270281161" rel="noopener" target="_blank">Zoom</a></dd>');
 
+    html = html.replace(/<dt>Section<\/dt>\s*<dd>[^<]*<\/dd>\s*<dt>Class number<\/dt>\s*<dd>[^<]*<\/dd>/, "");
+
     document.open();
     document.write(html);
     document.close();
