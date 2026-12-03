@@ -273,11 +273,86 @@ html {
 
             <tr>
               <td>
-                <strong>Product:</strong> PowerPoint presentation and integrated script.
+                <strong>What you need to submit:</strong>
+                <ul>
+                  <li>PowerPoint presentation</li>
+                  <li>PDF of the presentation with integrated script</li>
+                </ul>
               </td>
 
               <td>
-                <strong>Product:</strong> speech script and recorded delivery.
+                <strong>What you need to submit:</strong>
+                <ul>
+                  <li>Speech script (Google Doc)</li>
+                  <li>YouTube link to your recorded speech</li>
+                </ul>
+              </td>
+            </tr>
+
+          </tbody>
+
+        </table>
+
+      </div>
+
+    </div>
+
+  </div>
+
+
+  <!-- WHAT TO SUBMIT -->
+
+  <button id="submission-requirements" class="collapsible active" aria-expanded="true">
+    <span class="arrow"></span>
+    What You Need to Submit
+  </button>
+
+  <div class="content">
+
+    <div class="content-inner">
+
+      <div style="overflow-x: auto;">
+
+        <table class="option-table">
+
+          <thead>
+
+            <tr>
+              <th>Option A: Public Discourse Project</th>
+              <th>Option B: Future Retirement Speech</th>
+            </tr>
+
+          </thead>
+
+          <tbody>
+
+            <tr>
+              <td>
+                PowerPoint presentation, roughly eight to ten slides.
+              </td>
+
+              <td>
+                Speech script (Google Doc).
+              </td>
+            </tr>
+
+            <tr>
+              <td>
+                PDF of the presentation with integrated speaker notes/script.
+              </td>
+
+              <td>
+                YouTube link for the recorded speech.
+              </td>
+            </tr>
+
+            <tr>
+              <td>
+                Script should correspond to the slide content.
+              </td>
+
+              <td>
+                You may use notes, but the delivery should not look like a monotone script-reading hostage video. Do not bore your audience.
               </td>
             </tr>
 
@@ -373,6 +448,10 @@ html {
           Record yourself delivering the speech. You may use notes, but you should not appear to be reading from a monotone script like a hostage video.
         </li>
 
+        <li>
+          Submit your speech script as a Google Doc and your YouTube link to the recorded speech.
+        </li>
+
       </ol>
 
       <div class="note">
@@ -406,73 +485,6 @@ html {
       <p>
         Slides, visuals, examples, and stories should support what you are trying to communicate.
       </p>
-
-    </div>
-
-  </div>
-
-
-  <!-- WHAT TO SUBMIT -->
-
-  <button class="collapsible" aria-expanded="false">
-    <span class="arrow"></span>
-    What to Submit
-  </button>
-
-  <div class="content">
-
-    <div class="content-inner">
-
-      <div style="overflow-x: auto;">
-
-        <table class="option-table">
-
-          <thead>
-
-            <tr>
-              <th>Option A: Public Discourse Project</th>
-              <th>Option B: Future Retirement Speech</th>
-            </tr>
-
-          </thead>
-
-          <tbody>
-
-            <tr>
-              <td>
-                PowerPoint presentation, roughly eight to ten slides.
-              </td>
-
-              <td>
-                Speech script.
-              </td>
-            </tr>
-
-            <tr>
-              <td>
-                PDF of the presentation with integrated speaker notes/script.
-              </td>
-
-              <td>
-                YouTube link for the recorded speech.
-              </td>
-            </tr>
-
-            <tr>
-              <td>
-                Script should correspond to the slide content.
-              </td>
-
-              <td>
-                You may use notes, but the delivery should not look like a monotone script-reading hostage video. Do not bore your audience.
-              </td>
-            </tr>
-
-          </tbody>
-
-        </table>
-
-      </div>
 
     </div>
 
@@ -605,7 +617,7 @@ html {
         </li>
 
         <li>
-          Submit only the YouTube link in Canvas.
+          Submit the YouTube link in Canvas and submit your speech script as a Google Doc. Do not upload the video file to Canvas.
         </li>
 
         <li>
@@ -705,6 +717,16 @@ buttons.forEach(function(button) {
 
   });
 
+});
+
+
+/*
+  Open submission requirements on initial load without scrolling.
+*/
+const initialButton = document.getElementById("submission-requirements");
+updateHeight(initialButton.nextElementSibling);
+window.addEventListener("load", function() {
+  updateHeight(initialButton.nextElementSibling);
 });
 
 
